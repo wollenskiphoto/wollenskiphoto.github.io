@@ -3162,7 +3162,6 @@ function renderReleaseNotes() {
     return stage === 'stable' ? tr('estable') : stage;
   };
   const label = 'v'+current.version+' '+stageLabel(current.stage);
-  document.title = 'Darktable Watermark Studio · '+label;
   const trigger = $('openVersion');
   trigger.dataset.releaseStage = current.stage;
   trigger.textContent = current.stage === 'stable' ? 'v'+current.version : label;
