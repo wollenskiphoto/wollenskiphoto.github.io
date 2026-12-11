@@ -41,10 +41,23 @@ dialog h2{margin-top:0}
 dialog h3{margin:0 0 4px;font-size:1rem}
 dialog a{color:inherit;overflow-wrap:anywhere}
 dialog ul{padding-left:20px;margin:0}
-.about-channels{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,190px),1fr));gap:16px;margin:20px 0}
 .about-signature,.hint{color:var(--surface-muted)}
 .about-intro ~ p{margin-top:12px}
 dialog form{margin-top:20px;text-align:right}
+
+#contacto{width:min(480px,calc(100% - 32px));border-radius:16px;
+  background:linear-gradient(145deg,#222,#161616 72%);box-shadow:0 24px 80px #0009}
+.contact-header{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:20px}
+.contact-header h2{margin:0;font:400 clamp(30px,6vw,42px)/1.1 Georgia,serif;letter-spacing:-.04em}
+.contact-header form{margin:0}
+.contact-header button{min-height:44px;padding:8px 0 8px 8px;border:0;background:transparent;color:#ccc}
+.contact-links{border-top:1px solid var(--surface-border)}
+.contact-links a{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;
+  gap:2px 12px;padding:12px 8px;border-bottom:1px solid var(--surface-border);text-decoration:none}
+.contact-links a span:first-of-type{grid-column:1;color:#ccc;font-size:.875rem}
+.contact-links a span:last-child{grid-area:1 / 2 / span 2;color:#ccc}
+.contact-links a:hover,.contact-links a:focus-visible{background:#ffffff0b}
+.contact-links a:focus-visible,.contact-header button:focus-visible{outline-offset:-2px;border-radius:4px}
 
 .view-work{display:inline-block;padding:9px 13px;border:1px solid #fff;border-radius:8px;
   background:#fff;color:#111;text-decoration:none;font-weight:650}
@@ -184,12 +197,27 @@ dialog form{margin-top:20px;text-align:right}
 <form method="dialog"><button data-en="Close">Cerrar</button></form>
 </dialog>
 <dialog id="contacto" aria-labelledby="contactTitle">
+<div class="contact-header">
 <h2 id="contactTitle" data-en="Contact">Contacto</h2>
-<div class="about-channels">
-<article><h3 data-en="Social profiles">Redes sociales</h3><ul><li><a href="https://www.instagram.com/wollenskiphoto/">Instagram · @wollenskiphoto</a></li><li><a href="https://www.flickr.com/photos/201847336@N08/">Flickr · Wollenski Photo</a></li></ul></article>
-<article><h3 data-en="Email">Correo electrónico</h3><p><a href="mailto:wollenski.photo@proton.me">wollenski.photo@proton.me</a></p></article>
+<form method="dialog"><button type="submit" autofocus data-en="Close">Cerrar</button></form>
 </div>
-<form method="dialog"><button data-en="Close">Cerrar</button></form>
+<div class="contact-links">
+<a href="mailto:wollenski.photo@proton.me">
+  <strong data-en="Email">Correo electrónico</strong>
+  <span>wollenski.photo@proton.me</span>
+  <span aria-hidden="true">→</span>
+</a>
+<a href="https://www.instagram.com/wollenskiphoto/">
+  <strong>Instagram</strong>
+  <span>@wollenskiphoto</span>
+  <span aria-hidden="true">↗</span>
+</a>
+<a href="https://www.flickr.com/photos/201847336@N08/">
+  <strong>Flickr</strong>
+  <span>Wollenski Photo</span>
+  <span aria-hidden="true">↗</span>
+</a>
+</div>
 </dialog>
 <script>
 const language = document.getElementById('lang');
@@ -289,8 +317,14 @@ function bindSiteLanguage(select, fallback, translate) {
 }
 bindSiteLanguage(language, readPreference('lang'), applyLanguage);
 openAbout.addEventListener('click', () => about.showModal());
-document.getElementById('openContact').addEventListener('click', () => {
-  document.getElementById('contacto').showModal();
+const contact = document.getElementById('contacto');
+document.getElementById('openContact').addEventListener('click', () => contact.showModal());
+contact.addEventListener('click', event => {
+  if (event.target !== contact) return;
+  const {left, right, top, bottom} = contact.getBoundingClientRect();
+  if (event.clientX < left || event.clientX > right || event.clientY < top || event.clientY > bottom) {
+    contact.close();
+  }
 });
 function openLinkedAbout() {
   if (location.hash === '#sobre-wollenski-photo' && !about.open) about.showModal();
