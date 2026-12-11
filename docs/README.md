@@ -2,7 +2,7 @@
 
 [Visitar la web / Visit the site](https://wollenskiphoto.github.io/)
 
-- [Licencia de software WPSL v1.0 / WPSL v1.0 software license](LICENSE)
+- [Licencia de software WPSL v2.0 / WPSL v2.0 software license](LICENSE)
 - [Avisos y atribuciones / Notices and attributions](NOTICE.md)
 - [Privacidad / Privacy](PRIVACY.md)
 - [Historial / Changelog](CHANGELOG.md)

@@ -2,14 +2,14 @@
 
 ## Español
 
-- **Software propio.** El código y los componentes propios de software de la web y las herramientas se distribuyen conforme a la [WPSL v1.0](LICENSE).
+- **Software propio.** El código y los componentes propios de software de la web y las herramientas se distribuyen conforme a la [WPSL v2.0](LICENSE).
 - **Porfolio e identidad.** Las fotografías del porfolio, la fotografía de fondo y la identidad de Wollenski Photo conservan sus derechos de autor y de marca correspondientes. La WPSL del software no concede permisos de reutilización de las fotografías ni de la marca.
 - **Darktable Watermark Studio.** Herramienta independiente de darktable. Las fuentes incrustadas para previsualización, incluidas las variantes de Liberation, se distribuyen bajo SIL Open Font License 1.1. Los textos completos y las atribuciones figuran en el anexo de fuentes incrustadas.
 - **Photo Gear Studio.** Su catálogo adapta referencias de modelos y monturas de la [base de datos de Lensfun](https://github.com/lensfun/lensfun), bajo [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/). El proyecto seleccionó y normalizó esos datos y añadió especificaciones de fabricantes. Las fichas verificadas enlazan a la documentación oficial que sirve de referencia. Los nombres y las marcas de terceros pertenecen a sus titulares. El catálogo cita las fichas y los manuales de Nikon como fuentes de consulta. PGS es un proyecto independiente.
 
 ## English
 
-- **Original software.** The site and tools’ original software code and components are distributed under the [WPSL v1.0](LICENSE).
+- **Original software.** The site and tools’ original software code and components are distributed under the [WPSL v2.0](LICENSE).
 - **Portfolio and identity.** The portfolio photographs, background photograph, and Wollenski Photo identity retain their applicable copyright and trademark rights. The software license does not grant permission to reuse the photographs or brand.
 - **Darktable Watermark Studio.** An independent tool for darktable. The embedded preview fonts, including Liberation variants, are distributed under the SIL Open Font License 1.1. The embedded fonts appendix includes the full texts and attributions.
 - **Photo Gear Studio.** Its catalog adapts camera model and mount references from the [Lensfun database](https://github.com/lensfun/lensfun) under [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/). The project selected and normalized those data and added manufacturer specifications. Verified catalog records link to the corresponding official documentation. Third-party names and marks belong to their respective owners. The catalog cites Nikon documentation as a reference. PGS is an independent project.

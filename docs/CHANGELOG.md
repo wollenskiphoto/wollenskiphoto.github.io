@@ -2,6 +2,7 @@
 
 ## Español
 
+- **2026-12-11.** Publicación de la WPSL v2.0, una licencia bilingüe abreviada.
 - **2026-12-11.** Documentación administrativa centralizada en `docs/`. El fondo pasa a `general-resources/` y la galería a `porfolio/`.
 - **2026-12-10.** Indicador de posición en la portada y selector de idioma compartido entre MAIN y DWS.
 - **2026-12-09.** La portada y DWS se reúnen en un solo sitio. DWS se aloja en `herramientas/darktable-watermark-studio/`.
@@ -10,6 +11,7 @@ Photo Gear Studio sigue en desarrollo.
 
 ## English
 
+- **2026-12-11.** Published WPSL v2.0, a shorter bilingual license.
 - **2026-12-11.** Centralized site documentation in `docs/`. The background moved to `general-resources/` and the gallery to `porfolio/`.
 - **2026-12-10.** Added a homepage scroll position indicator and a shared language preference for the homepage and DWS.
 - **2026-12-09.** The homepage and DWS moved to a single site. DWS is hosted under `herramientas/darktable-watermark-studio/`.

@@ -1,370 +1,61 @@
-# WOLLENSKI PHOTO SOFTWARE LICENSE
-## WPSL — Versión 1.0
+# Wollenski Photo Software License (WPSL) · v2.0
 
-Copyright © 2026 Miguel Moreno Moreno — Wollenski Photo.
+## Español · Texto de referencia
 
-Todos los derechos reservados, salvo aquellos expresamente concedidos mediante la presente licencia o reconocidos por la legislación aplicable.
+Copyright © 2026 Wollenski Photo
 
-**Naturaleza de la licencia:** propietaria de uso gratuito.
+### 1. Uso de la web y las herramientas
 
-### 1. Titularidad
+Wollenski Photo autoriza gratuitamente a cualquier persona a acceder a su sitio web y utilizar sus herramientas tal como se ofrecen, con fines comerciales y no comerciales. Se permite descargar y conservar una copia para uso propio y compartir los enlaces oficiales.
 
-Miguel Moreno Moreno, bajo la denominación Wollenski Photo, en adelante «el Titular», ostenta los derechos de propiedad intelectual e industrial que legalmente le correspondan sobre el software distribuido bajo la presente licencia.
+### 2. Modificación y distribución
 
-La concesión de esta licencia no supone la transmisión de la titularidad de dichos derechos.
+Salvo autorización previa y por escrito de Wollenski Photo, queda prohibido modificar los componentes propios de la web y las herramientas, suprimir sus avisos de autoría o licencia, o redistribuir, vender, sublicenciar o alojar copias totales o parciales, incluso intactas. Se respetan las excepciones y derechos reconocidos por la legislación aplicable, así como las facultades de visualización y fork previstas en las condiciones de GitHub para los repositorios públicos.
 
-### 2. Objeto y ámbito de aplicación
+### 3. Resultados y atribución
 
-La presente licencia regula el acceso, la descarga, la utilización y la explotación del software publicado por Wollenski Photo que incorpore una referencia expresa a la Wollenski Photo Software License (WPSL).
+Puedes utilizar, modificar, compartir y comercializar tus propios resultados sin mencionar a Wollenski Photo ni a la herramienta utilizada. Debes respetar los derechos sobre cualquier material incorporado al resultado. Este permiso no permite atribuirte la autoría de la web o de las herramientas.
 
-A efectos de esta licencia, se entiende por «Software» la aplicación informática, su código fuente, sus elementos de interfaz, documentación, recursos gráficos, archivos complementarios y demás componentes distribuidos como parte del producto, en la medida en que se encuentren sujetos a derechos del Titular.
+### 4. Fotografías y logotipos
 
-Los componentes pertenecientes a terceros se regirán por sus respectivas licencias y condiciones de uso.
+Wollenski Photo se reserva todos los derechos sobre sus fotografías, incluidas las del porfolio y la imagen de fondo, y sobre sus logotipos. Su visualización en el sitio o en las herramientas no autoriza a reutilizarlos, reproducirlos, modificarlos, redistribuirlos ni incorporarlos a trabajos propios, sean comerciales o no comerciales. Cualquier uso que requiera autorización deberá contar con permiso previo y por escrito.
 
-### 3. Concesión de licencia
+### 5. Recursos de terceros
 
-El Titular concede al usuario una licencia de uso gratuita, no exclusiva, de ámbito territorial mundial, no transferible y no sublicenciable, de duración indefinida mientras se respeten las presentes condiciones.
+Las fuentes publicadas bajo la SIL Open Font License 1.1 conservan esa licencia. Los demás recursos de terceros conservan sus licencias respectivas. Wollenski Photo y quienes utilicen, incorporen o redistribuyan esos recursos deben cumplir las condiciones aplicables, incluidas las de atribución y conservación de avisos. Consulta NOTICE.md para ver las licencias y atribuciones correspondientes.
 
-La licencia autoriza la utilización del Software tanto con fines personales como profesionales, educativos, académicos, artísticos y comerciales.
+### 6. Garantías, soporte y permisos
 
-No se establece ninguna limitación relativa al número de usos, proyectos o dispositivos propios en los que pueda utilizarse legítimamente el Software.
+El sitio y las herramientas se ofrecen tal como están, sin garantías adicionales ni compromiso de soporte, en la medida permitida por la legislación aplicable. Para solicitar permisos, escribe a wollenski.photo@proton.me.
 
-No se exige el pago de cuotas, cánones, regalías ni contraprestaciones económicas por los usos expresamente autorizados.
+Si hay discrepancias entre ambas versiones, prevalece el texto en español.
 
-### 4. Usos autorizados
+## English · Translation
 
-El usuario queda autorizado a:
+Copyright © 2026 Wollenski Photo
 
-a) Acceder al Software y utilizarlo a través de los canales oficiales de distribución.
+### 1. Use of the website and tools
 
-b) Descargar y almacenar copias para su propio uso.
+Wollenski Photo allows anyone, free of charge, to access its website and use its tools as provided, for commercial and non-commercial purposes. You may download and keep a copy for your own use and share official links.
 
-c) Ejecutar el Software localmente y sin conexión a Internet, cuando sus características técnicas lo permitan.
+### 2. Modification and distribution
 
-d) Utilizar el Software en actividades personales, profesionales, educativas, académicas, artísticas o comerciales.
+Without prior written permission from Wollenski Photo, you may not modify its original website or tool components, remove their authorship or license notices, or redistribute, sell, sublicense, or host full or partial copies, including unchanged copies. This is subject to rights and exceptions under applicable law and to the rights to view and fork public repositories under GitHub’s terms.
 
-e) Configurar y personalizar el Software mediante las funcionalidades y opciones expresamente previstas en su interfaz.
+### 3. Outputs and attribution
 
-f) Generar, guardar, modificar, compartir, distribuir y comercializar los resultados obtenidos mediante su utilización, conforme al apartado 6.
+You may use, modify, share, and commercialize your own outputs without crediting Wollenski Photo or the tool used. You must respect the rights in any material incorporated into your outputs. This permission does not allow you to claim authorship of the website or tools.
 
-g) Realizar las copias de seguridad y demás actos reconocidos por la legislación aplicable.
+### 4. Photographs and logos
 
-h) Compartir enlaces a los canales oficiales de publicación y distribución del Software.
+Wollenski Photo reserves all rights in its photographs, including the portfolio and background photographs, and its logos. Displaying them on the website or in the tools does not authorize you to reuse, reproduce, modify, redistribute, or incorporate them into your own work, for commercial or non-commercial purposes. Uses requiring authorization are subject to prior written permission.
 
-### 5. Restricciones
+### 5. Third-party resources
 
-Salvo autorización previa y por escrito del Titular, y sin perjuicio de los derechos y excepciones reconocidos por la legislación aplicable, el usuario no queda autorizado a:
+Fonts released under the SIL Open Font License 1.1 remain under that license. Other third-party resources retain their respective licenses. Wollenski Photo and anyone using, incorporating, or redistributing those resources must comply with the applicable terms, including attribution and preservation of notices. See NOTICE.md for the relevant licenses and credits.
 
-a) Modificar, adaptar, traducir, transformar o crear obras derivadas a partir de los elementos protegidos del Software, incluso cuando dichas modificaciones se destinen exclusivamente al uso privado.
+### 6. Warranties, support, and permission requests
 
-b) Redistribuir, publicar o poner a disposición de terceros copias totales o parciales de los elementos protegidos del Software, tanto en su versión original como modificada, de forma gratuita u onerosa.
+The website and tools are provided as is, without additional warranties or a commitment to provide support, to the extent permitted by applicable law. For permission requests, email wollenski.photo@proton.me.
 
-c) Alojar, replicar o publicar el Software en páginas web, servidores, plataformas, repositorios o servicios distintos de los autorizados por el Titular.
-
-d) Vender, alquilar, sublicenciar o comercializar el Software, sus copias o sus versiones derivadas.
-
-e) Incorporar elementos protegidos del Software a otros productos, aplicaciones o servicios para su posterior distribución o explotación sin autorización.
-
-f) Suprimir, alterar u ocultar los avisos legítimos de autoría, propiedad intelectual, licencia o procedencia incorporados al Software.
-
-g) Presentar el Software o sus elementos protegidos como una creación propia o atribuirse falsamente su autoría.
-
-h) Utilizar la identidad de Wollenski Photo de forma que pueda inducir a confusión respecto de la autoría, procedencia, aprobación o carácter oficial de un producto o servicio.
-
-Las restricciones anteriores no impedirán el ejercicio de derechos legalmente reconocidos al usuario, incluidos los relativos a la observación, estudio, comprobación del funcionamiento, copia de seguridad, corrección de errores e interoperabilidad, cuando resulten aplicables.
-
-Tampoco se extenderán a ideas, principios, funcionalidades, conocimientos o elementos que no sean susceptibles de protección jurídica.
-
-### 6. Resultados generados mediante el Software
-
-La utilización del Software no atribuye al Titular derechos de propiedad intelectual sobre las fotografías, documentos, imágenes, diseños, configuraciones, archivos o demás contenidos propios del usuario por el mero hecho de haber sido creados, tratados o generados mediante el Software.
-
-El usuario podrá utilizar, modificar, reproducir, publicar, distribuir y comercializar los resultados generados, incluyendo, entre otros:
-
-- Fotografías e imágenes.
-- Marcas de agua.
-- Archivos SVG.
-- Textos y composiciones.
-- Configuraciones y preajustes propios.
-- Documentos y otros archivos de salida.
-
-Esta autorización comprende tanto los usos personales como profesionales y comerciales.
-
-No será obligatorio incluir una atribución, referencia, enlace o reconocimiento a Wollenski Photo en los resultados generados.
-
-No obstante, la autorización anterior no comprende derechos sobre marcas, logotipos, recursos gráficos protegidos, componentes de terceros u otros elementos incorporados a los resultados cuya utilización requiera una autorización específica.
-
-La distribución de los resultados no podrá utilizarse como medio para redistribuir encubiertamente el Software o sus componentes protegidos.
-
-### 7. Identidad corporativa y signos distintivos
-
-La denominación Wollenski Photo, sus logotipos, símbolos, elementos gráficos y demás signos distintivos quedan reservados al Titular en la medida en que estén jurídicamente protegidos.
-
-Su inclusión en el Software no supone la concesión de una licencia general para reproducirlos o utilizarlos como identidad propia, marca de agua personal, distintivo comercial o elemento identificativo de terceros.
-
-Cuando el Software incorpore dichos elementos como ejemplos, demostraciones o recursos de previsualización, su utilización queda limitada a esa finalidad dentro de la aplicación.
-
-La exportación técnica de un archivo que contenga elementos identificativos de Wollenski Photo no implica por sí misma autorización para su publicación o explotación.
-
-Cualquier otro uso requerirá autorización previa y por escrito del Titular, salvo los usos legítimos permitidos por la legislación aplicable.
-
-### 8. Publicación en repositorios públicos
-
-La disponibilidad pública del código fuente no implica su incorporación al dominio público ni su distribución bajo una licencia de código abierto.
-
-Cuando el Software se publique en GitHub u otra plataforma de alojamiento de código, serán igualmente aplicables las condiciones de servicio de dicha plataforma.
-
-En particular, la presente licencia no pretende restringir las facultades de visualización, reproducción mediante bifurcación del repositorio —fork— u otros usos expresamente concedidos mediante las condiciones aplicables de la plataforma.
-
-Salvo en la medida autorizada por dichas condiciones o por la legislación, estas facultades no constituyen una autorización general para modificar, redistribuir, comercializar o alojar independientemente los elementos protegidos del Software.
-
-### 9. Derechos de terceros e independencia
-
-El Software podrá incorporar referencias, denominaciones, formatos, funcionalidades, estándares o elementos relacionados con productos y servicios de terceros.
-
-Los derechos correspondientes a dichos elementos pertenecen a sus respectivos titulares y quedan sujetos a sus propias condiciones y licencias.
-
-Salvo indicación expresa en contrario, el Software constituye un desarrollo independiente y no implica afiliación, patrocinio, certificación, aprobación ni respaldo oficial por parte de los titulares de los productos o servicios mencionados.
-
-La presente licencia no concede derechos sobre elementos pertenecientes a terceros.
-
-### 10. Desarrollo asistido por inteligencia artificial
-
-El Software podrá haber sido concebido, desarrollado, revisado, documentado o perfeccionado mediante herramientas de inteligencia artificial, bajo la dirección y supervisión del Titular.
-
-La presente licencia se aplica a los derechos que legalmente correspondan al Titular sobre las aportaciones humanas originales y demás elementos susceptibles de protección.
-
-La utilización de herramientas de inteligencia artificial no supone una reivindicación de derechos exclusivos sobre contenidos o elementos que no puedan ser objeto de protección conforme a la legislación aplicable.
-
-### 11. Privacidad y tratamiento de la información
-
-La presente licencia no atribuye al Titular derechos sobre los datos personales, fotografías, archivos, configuraciones o contenidos propios que el usuario introduzca en el Software.
-
-Las condiciones relativas al tratamiento de datos personales, almacenamiento local, utilización de servicios externos y demás aspectos relacionados con la privacidad se establecerán, cuando proceda, en la documentación específica de cada aplicación.
-
-Los servicios de alojamiento, distribución o infraestructura utilizados por el Software podrán estar sujetos a sus propias políticas de privacidad y condiciones de servicio.
-
-### 12. Gratuidad y donaciones
-
-El Software se distribuye gratuitamente bajo las condiciones de esta licencia.
-
-El Titular podrá aceptar donaciones o contribuciones económicas voluntarias destinadas a apoyar el desarrollo, mantenimiento o continuidad de sus proyectos.
-
-La realización de una donación no constituye un requisito para utilizar el Software ni implica la adquisición de derechos adicionales, prestaciones garantizadas, acceso preferente, servicios de asistencia o compromisos de desarrollo, salvo acuerdo expreso en contrario.
-
-### 13. Garantías y responsabilidad
-
-En la máxima medida permitida por la legislación aplicable, el Software se proporciona en su estado actual, sin garantías expresas o implícitas adicionales a las legalmente exigibles.
-
-El Titular no garantiza que el Software esté libre de errores, que funcione de manera ininterrumpida, que sea compatible con todos los sistemas y aplicaciones, ni que resulte adecuado para todas las finalidades particulares del usuario.
-
-Corresponde al usuario comprobar la idoneidad del Software y verificar los resultados obtenidos antes de utilizarlos en sus actividades.
-
-En la medida legalmente permitida, el Titular no responderá por daños indirectos, pérdida de datos, pérdida de beneficios, interrupciones de actividad o perjuicios derivados de la utilización o imposibilidad de utilización del Software.
-
-Nada de lo dispuesto en este apartado excluirá o limitará responsabilidades, garantías o derechos cuya exclusión o limitación esté prohibida por la legislación aplicable.
-
-### 14. Actualizaciones, disponibilidad y asistencia técnica
-
-La distribución gratuita del Software no implica obligación alguna de desarrollar nuevas versiones, proporcionar actualizaciones, corregir errores, garantizar la compatibilidad futura o prestar asistencia técnica, salvo cuando exista una obligación legal aplicable.
-
-El Titular podrá modificar, actualizar, suspender o interrumpir el desarrollo y la distribución de sus aplicaciones.
-
-La retirada del Software de los canales oficiales de distribución no extinguirá por sí misma la autorización de uso legítimamente adquirida sobre las copias anteriormente obtenidas.
-
-Las nuevas versiones podrán distribuirse bajo condiciones diferentes, expresamente indicadas en el momento de su publicación.
-
-### 15. Vigencia y extinción
-
-La presente licencia tendrá duración indefinida mientras el usuario respete sus condiciones.
-
-El incumplimiento sustancial de las condiciones podrá dar lugar a la extinción de los permisos concedidos, conforme a la legislación aplicable.
-
-En caso de extinción, el usuario deberá cesar en los usos que requieran autorización del Titular y eliminar las copias cuya conservación deje de estar autorizada, sin perjuicio de los derechos que le correspondan legalmente.
-
-La extinción de la licencia no afectará por sí misma a los derechos legítimamente adquiridos sobre los resultados propios generados antes de dicha extinción.
-
-Las disposiciones relativas a titularidad, restricciones, signos distintivos, responsabilidad y legislación aplicable conservarán sus efectos cuando corresponda.
-
-### 16. Legislación aplicable y resolución de controversias
-
-La presente licencia se regirá e interpretará conforme a la legislación española y, cuando corresponda, al Derecho de la Unión Europea.
-
-Las controversias derivadas de su interpretación o aplicación se someterán a los órganos jurisdiccionales que resulten legalmente competentes.
-
-Lo anterior se entiende sin perjuicio de las normas imperativas aplicables en otras jurisdicciones y de los derechos reconocidos a los consumidores.
-
-### 17. Interpretación y divisibilidad
-
-Si alguna disposición de la presente licencia fuera declarada inválida, inaplicable o contraria a la legislación, dicha circunstancia no afectará a las restantes disposiciones, siempre que estas puedan conservar su finalidad y eficacia de manera independiente.
-
-La presente licencia no podrá interpretarse como una renuncia a derechos irrenunciables ni como una ampliación de los derechos exclusivos del Titular más allá de los reconocidos legalmente.
-
-### 18. Idioma
-
-La presente licencia se redacta originalmente en español y podrá acompañarse de una traducción al inglés u otros idiomas.
-
-En caso de discrepancia interpretativa, prevalecerá la versión española, salvo cuando la legislación aplicable establezca lo contrario.
-
-### 19. Contacto y autorizaciones adicionales
-
-Las solicitudes de autorización para usos no contemplados en la presente licencia, así como las consultas relacionadas con sus condiciones, podrán dirigirse a:
-
-Wollenski Photo  
-Miguel Moreno Moreno  
-España  
-wollenski.photo@proton.me
-
----
-
-Wollenski Photo Software License (WPSL)
-
-Versión 1.0 — 2026
-
-FIN DE LA LICENCIA
-
----
-
-# WOLLENSKI PHOTO SOFTWARE LICENSE
-## WPSL — Version 1.0
-
-English translation. The Spanish version controls as stated in section 18.
-
-Copyright © 2026 Miguel Moreno Moreno — Wollenski Photo.
-
-All rights reserved, except for those expressly granted under this License or recognized by applicable law.
-
-**License type:** Proprietary freeware license.
-
-### 1. Ownership
-
-Miguel Moreno Moreno, operating under the name Wollenski Photo, hereinafter referred to as the “Rights Holder,” holds such intellectual and industrial property rights as legally belong to him in the Software distributed under this License.
-
-The granting of this License does not constitute a transfer of ownership of such rights.
-
-### 2. Purpose and scope
-
-This License governs access to, downloading, use, and exploitation of Software published by Wollenski Photo that expressly references the Wollenski Photo Software License (WPSL).
-
-For the purposes of this License, “Software” means the application, its source code, interface elements, documentation, graphical assets, supplementary files, and other components distributed as part of the product, insofar as they are subject to rights held by the Rights Holder.
-
-Third-party components shall remain subject to their respective licenses and terms of use.
-
-### 3. Grant of license
-
-The Rights Holder grants the user a royalty-free, non-exclusive, worldwide, non-transferable, and non-sublicensable license of indefinite duration, provided that these terms are respected.
-
-This License authorizes the use of the Software for personal, professional, educational, academic, artistic, and commercial purposes.
-
-No restriction is imposed on the number of uses, projects, or devices belonging to the user on which the Software may lawfully be used.
-
-No fees, royalties, or other financial consideration are required for the expressly authorized uses.
-
-### 4. Permitted uses
-
-The user is authorized to:
-
-a) Access and use the Software through its official distribution channels.
-
-b) Download and retain copies for their own use.
-
-c) Run the Software locally and offline, where its technical characteristics permit.
-
-d) Use the Software for personal, professional, educational, academic, artistic, or commercial activities.
-
-e) Configure and customize the Software through the features and options expressly provided by its interface.
-
-f) Generate, save, modify, share, distribute, and commercialize outputs produced through its use, in accordance with Section 6.
-
-g) Make backup copies and perform other acts permitted by applicable law.
-
-h) Share links to the official publication and distribution channels of the Software.
-
-### 5. Restrictions
-
-Unless prior written authorization has been obtained from the Rights Holder, and without prejudice to rights and exceptions recognized by applicable law, the user is not authorized to:
-
-a) Modify, adapt, translate, transform, or create derivative works from protected elements of the Software, even where such modifications are intended exclusively for private use.
-
-b) Redistribute, publish, or otherwise make available to third parties complete or partial copies of protected elements of the Software, whether in original or modified form, free of charge or for payment.
-
-c) Host, replicate, or publish the Software on websites, servers, platforms, repositories, or services other than those authorized by the Rights Holder.
-
-d) Sell, rent, sublicense, or commercialize the Software, its copies, or derivative versions.
-
-e) Incorporate protected elements of the Software into other products, applications, or services for subsequent distribution or exploitation without authorization.
-
-f) Remove, alter, or conceal legitimate authorship, intellectual property, licensing, or origin notices incorporated into the Software.
-
-g) Present the Software or its protected elements as one's own creation or falsely claim authorship.
-
-h) Use the Wollenski Photo identity in a manner that may mislead others regarding the authorship, origin, approval, or official status of a product or service.
-
-These restrictions shall not prevent the exercise of legally recognized user rights, including those relating to observation, study, testing, backup copies, error correction, and interoperability, where applicable.
-
-Nor shall they extend to ideas, principles, functionality, knowledge, or other elements that are not eligible for legal protection.
-
-### 6. Outputs generated using the Software
-
-Use of the Software does not give the Rights Holder intellectual property rights over the user’s own photographs, documents, images, designs, configurations, files, or other content merely because they were created, processed, or generated using the Software.
-
-Users may use, modify, reproduce, publish, distribute, and commercialize outputs including photographs and images, watermarks, SVG files, text and compositions, their own configurations and presets, documents, and other output files. This permission covers personal, professional, and commercial use. No attribution, reference, link, or acknowledgment of Wollenski Photo is required in outputs.
-
-This permission does not cover trademarks, logos, protected graphics, third-party components, or other elements in the outputs that require specific authorization. Distribution of outputs may not be used to circumvent the restrictions on redistributing the Software or its protected components.
-
-### 7. Brand identity and distinctive signs
-
-The Wollenski Photo name, logos, symbols, graphics, and other distinctive signs are reserved to the Rights Holder to the extent legally protected. Their inclusion grants no general license to use them as one’s own identity, watermark, commercial mark, or third-party identifier. Examples, demonstrations, and preview assets may be used for those purposes within the application. Exporting a file containing these assets does not authorize its publication or exploitation. Other uses require prior written authorization unless permitted by applicable law.
-
-### 8. Publication in public repositories
-
-Public availability of source code does not place it in the public domain or make it open source. When the Software is published on GitHub or another code hosting platform, that platform’s terms also apply. This License does not restrict viewing, forking, or other uses expressly granted by those terms. Beyond those terms and applicable law, these permissions do not authorize modification, redistribution, commercialization, or independent hosting of protected elements.
-
-### 9. Third-party rights and independence
-
-The Software may incorporate references, names, formats, features, standards, or elements relating to third-party products or services. Their respective owners retain their rights, subject to their own terms and licenses. Unless expressly stated otherwise, the Software is independently developed and is not affiliated with, sponsored, certified, approved, or endorsed by those owners. This License grants no rights over third-party elements.
-
-### 10. AI-assisted development
-
-AI tools may have assisted in conceiving, developing, reviewing, documenting, or refining the Software under the Rights Holder’s direction and supervision. This License applies to the Rights Holder’s legally recognized rights in original human contributions and other protectable elements. Use of AI tools does not assert exclusive rights over material ineligible for protection under applicable law.
-
-### 11. Privacy and data processing
-
-This License grants the Rights Holder no rights over personal data, photographs, files, configurations, or other content supplied by users. Application-specific documentation sets out, where applicable, the terms governing personal data, local storage, external services, and other privacy matters. Hosting, distribution, and infrastructure providers may have their own privacy policies and terms.
-
-### 12. Free use and donations
-
-The Software is distributed free of charge under this License. The Rights Holder may accept voluntary donations to support development, maintenance, or continuity. Donations are not required and grant no additional rights, guaranteed benefits, priority access, support, or development commitment unless expressly agreed otherwise.
-
-### 13. Warranties and liability
-
-To the maximum extent permitted by law, the Software is provided as is, without express or implied warranties beyond those required by law. The Rights Holder does not guarantee error-free or uninterrupted operation, universal compatibility, or fitness for every user purpose. Users must check suitability and verify outputs before use. To the extent permitted by law, the Rights Holder is not liable for indirect damage, data or profit loss, business interruption, or harm arising from use of or inability to use the Software. This section does not limit or exclude liability, warranties, or rights where prohibited by law.
-
-### 14. Updates, availability, and support
-
-Free distribution creates no obligation to develop new releases, provide updates, fix errors, ensure future compatibility, or offer support, except as required by law. The Rights Holder may change, update, suspend, or discontinue development and distribution. Withdrawal from official channels does not by itself end lawful use rights for copies already obtained. New releases may carry different terms expressly stated on publication.
-
-### 15. Duration and termination
-
-The License continues indefinitely while its conditions are observed. A material breach may terminate permissions in accordance with applicable law. On termination, users must stop uses requiring authorization and delete copies they are no longer permitted to keep, subject to statutory rights. Termination does not by itself affect rights lawfully acquired in the user’s own earlier outputs. Provisions concerning ownership, restrictions, distinctive signs, liability, and governing law survive where applicable.
-
-### 16. Governing law and dispute resolution
-
-Spanish law and, where applicable, European Union law govern the License. Disputes go to the courts with jurisdiction under applicable law. Mandatory rules of other jurisdictions and consumer rights are preserved.
-
-### 17. Interpretation and severability
-
-If a provision is invalid, unenforceable, or contrary to law, the others remain effective where they can independently serve their purpose. This License does not waive non-waivable rights or extend the Rights Holder’s exclusive rights beyond those recognized by law.
-
-### 18. Language
-
-The original is in Spanish and may be accompanied by English or other translations. The Spanish version controls in case of discrepancy unless applicable law provides otherwise.
-
-### 19. Contact and additional permissions
-
-Wollenski Photo  
-Miguel Moreno Moreno  
-Spain  
-wollenski.photo@proton.me
-
-Wollenski Photo Software License (WPSL) · Version 1.0 · 2026
+If the two versions differ, the Spanish text prevails.
