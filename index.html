@@ -12,7 +12,7 @@ body{margin:0;color:var(--ink);font:16px/1.55 system-ui,sans-serif;background:va
 body::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;
   background:
     linear-gradient(to right,#000 0%,rgba(0,0,0,.83) 32%,rgba(0,0,0,.38) 65%,transparent 100%),
-    url("pinos-portada.webp") left center / cover no-repeat #111}
+    url("general-resources/pinos-portada.webp") left center / cover no-repeat #111}
 
 .intro{width:min(100%,1040px);min-height:100dvh;margin:auto;padding:clamp(24px,6vw,80px);
   display:flex;flex-direction:column;justify-content:center;align-items:flex-start}
@@ -125,7 +125,7 @@ dialog form{margin-top:20px;text-align:right}
 <p class="signature">Photography &amp; Visual Art</p>
 <p class="location" data-en="Miguel Moreno · Tres Cantos · Madrid · Spain">Miguel Moreno · Tres Cantos · Madrid · España</p>
 <div class="about-action">
-<a class="view-work" href="#obra" data-en="View work">Ver porfolio</a>
+<a class="view-work" href="#porfolio" data-en="View work">Ver porfolio</a>
 <button id="openAbout" type="button" aria-haspopup="dialog" aria-controls="sobre-wollenski-photo" data-en="About Wollenski Photo">Sobre Wollenski Photo</button>
 <button id="openContact" type="button" aria-haspopup="dialog" aria-controls="contacto" data-en="Contact">Contacto</button>
 </div>
@@ -133,29 +133,29 @@ dialog form{margin-top:20px;text-align:right}
 <h2 id="toolsTitle" data-en="Tools">Herramientas</h2>
 <div class="tool-links">
 <a data-site-language-link href="herramientas/darktable-watermark-studio/index.html">Darktable Watermark Studio</a>
-<a data-site-language-link href="herramientas/photo-gear-studio/index.html">Photo Gear Studio</a>
 </div>
 </section>
 </div></div>
-<section class="gallery" id="obra" aria-labelledby="galleryTitle">
+<div id="obra" aria-hidden="true"></div>
+<section class="gallery" id="porfolio" aria-labelledby="galleryTitle">
 <div class="gallery-inner">
 <h2 id="galleryTitle" data-en="Selected work">Porfolio</h2>
 <div class="gallery-grid">
 <div class="gallery-row" style="--photo-columns:1.576044fr 0.667500fr 1.500375fr">
-<a href="obra/0.webp"><img src="obra/0.webp" width="2000" height="1269" loading="lazy" decoding="async" alt="Catenarias y estructuras metálicas sobre las vías" data-alt-en="Overhead wires and metal structures above railway tracks"></a>
-<a class="portrait" href="obra/1.webp"><img src="obra/1.webp" width="1335" height="2000" loading="lazy" decoding="async" alt="Fachada de piedra frente a una plaza empedrada" data-alt-en="Stone façade across a cobbled square"></a>
-<a href="obra/2.webp"><img src="obra/2.webp" width="2000" height="1333" loading="lazy" decoding="async" alt="Coche de carreras rojo en movimiento" data-alt-en="Red race car in motion"></a>
+<a href="porfolio/0.webp"><img src="porfolio/0.webp" width="2000" height="1269" loading="lazy" decoding="async" alt="Catenarias y estructuras metálicas sobre las vías" data-alt-en="Overhead wires and metal structures above railway tracks"></a>
+<a class="portrait" href="porfolio/1.webp"><img src="porfolio/1.webp" width="1335" height="2000" loading="lazy" decoding="async" alt="Fachada de piedra frente a una plaza empedrada" data-alt-en="Stone façade across a cobbled square"></a>
+<a href="porfolio/2.webp"><img src="porfolio/2.webp" width="2000" height="1333" loading="lazy" decoding="async" alt="Coche de carreras rojo en movimiento" data-alt-en="Red race car in motion"></a>
 </div>
 <div class="gallery-row" style="--photo-columns:0.667500fr 1.498127fr 1.500375fr">
-<a class="portrait" href="obra/3.webp"><img src="obra/3.webp" width="1335" height="2000" loading="lazy" decoding="async" alt="Una persona entre columnas de hormigón" data-alt-en="A person among concrete columns"></a>
-<a href="obra/4.webp"><img src="obra/4.webp" width="2000" height="1335" loading="lazy" decoding="async" alt="La luna sobre las montañas con aves en vuelo" data-alt-en="The moon above the mountains with birds in flight"></a>
-<a href="obra/5.webp"><img src="obra/5.webp" width="2000" height="1333" loading="lazy" decoding="async" alt="Farola bajo una estela blanca en el cielo" data-alt-en="Streetlamp beneath a white trail in the sky"></a>
+<a class="portrait" href="porfolio/3.webp"><img src="porfolio/3.webp" width="1335" height="2000" loading="lazy" decoding="async" alt="Una persona entre columnas de hormigón" data-alt-en="A person among concrete columns"></a>
+<a href="porfolio/4.webp"><img src="porfolio/4.webp" width="2000" height="1335" loading="lazy" decoding="async" alt="La luna sobre las montañas con aves en vuelo" data-alt-en="The moon above the mountains with birds in flight"></a>
+<a href="porfolio/5.webp"><img src="porfolio/5.webp" width="2000" height="1333" loading="lazy" decoding="async" alt="Farola bajo una estela blanca en el cielo" data-alt-en="Streetlamp beneath a white trail in the sky"></a>
 </div>
 <div class="gallery-row" style="--photo-columns:1.498127fr 0.666588fr 1.498127fr 0.667000fr">
-<a href="obra/6.webp"><img src="obra/6.webp" width="2000" height="1335" loading="lazy" decoding="async" alt="Coche de carreras verde en una curva" data-alt-en="Green race car rounding a bend"></a>
-<a class="portrait" href="obra/7.webp"><img src="obra/7.webp" width="2831" height="4247" loading="lazy" decoding="async" alt="Coches en una carretera con efecto de movimiento" data-alt-en="Cars on a road with motion blur"></a>
-<a href="obra/8.webp"><img src="obra/8.webp" width="2000" height="1335" loading="lazy" decoding="async" alt="Follaje amarillo con efecto de movimiento" data-alt-en="Yellow foliage with motion blur"></a>
-<a class="portrait" href="obra/9.webp"><img src="obra/9.webp" width="1334" height="2000" loading="lazy" decoding="async" alt="Pilas de neumáticos en blanco y negro" data-alt-en="Stacks of tyres in black and white"></a>
+<a href="porfolio/6.webp"><img src="porfolio/6.webp" width="2000" height="1335" loading="lazy" decoding="async" alt="Coche de carreras verde en una curva" data-alt-en="Green race car rounding a bend"></a>
+<a class="portrait" href="porfolio/7.webp"><img src="porfolio/7.webp" width="2831" height="4247" loading="lazy" decoding="async" alt="Coches en una carretera con efecto de movimiento" data-alt-en="Cars on a road with motion blur"></a>
+<a href="porfolio/8.webp"><img src="porfolio/8.webp" width="2000" height="1335" loading="lazy" decoding="async" alt="Follaje amarillo con efecto de movimiento" data-alt-en="Yellow foliage with motion blur"></a>
+<a class="portrait" href="porfolio/9.webp"><img src="porfolio/9.webp" width="1334" height="2000" loading="lazy" decoding="async" alt="Pilas de neumáticos en blanco y negro" data-alt-en="Stacks of tyres in black and white"></a>
 </div>
 </div>
 </div>
