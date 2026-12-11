@@ -1,4 +1,13 @@
-# Guía de Wollenski Photo / Wollenski Photo guide
+# Wollenski Photo
+
+[Visitar la web / Visit the site](https://wollenskiphoto.github.io/)
+
+- [Licencia de software WPSL v1.0 / WPSL v1.0 software license](LICENSE)
+- [Avisos y atribuciones / Notices and attributions](NOTICE.md)
+- [Privacidad / Privacy](PRIVACY.md)
+- [Historial / Changelog](CHANGELOG.md)
+
+Para trabajar en el repositorio, consulta [AGENTS.md](../AGENTS.md). For repository guidance, see [AGENTS.md](../AGENTS.md).
 
 ## Español
 
