@@ -1,9 +1,28 @@
-# Historial / Changelog
+# Historial de Wollenski Photo / Wollenski Photo changelog
 
-## v1.1 estable / stable · 2026-12-09
+## Español
 
-### Español
+- **2026-12-11.** Documentación administrativa centralizada en `docs/`. El fondo pasa a `general-resources/` y la galería a `porfolio/`.
+- **2026-12-10.** Indicador de posición en la portada y selector de idioma compartido entre MAIN y DWS.
+- **2026-12-09.** La portada y DWS se reúnen en un solo sitio. DWS se aloja en `herramientas/darktable-watermark-studio/`.
 
+Photo Gear Studio sigue en desarrollo.
+
+## English
+
+- **2026-12-11.** Centralized site documentation in `docs/`. The background moved to `general-resources/` and the gallery to `porfolio/`.
+- **2026-12-10.** Added a homepage scroll position indicator and a shared language preference for the homepage and DWS.
+- **2026-12-09.** The homepage and DWS moved to a single site. DWS is hosted under `herramientas/darktable-watermark-studio/`.
+
+Photo Gear Studio remains in development.
+
+## Darktable Watermark Studio
+
+### v1.1 estable / stable · 2026-12-09
+
+#### Español
+
+- 2026-12-10 · El selector con icono de idioma se sitúa arriba a la derecha y comparte la elección con la portada.
 - 2026-12-09 · DWS usa siempre el modo oscuro y elimina el selector de tema.
 - 2026-12-09 · El logotipo de Wollenski Photo enlaza a la portada principal publicada y conserva el idioma seleccionado.
 - 2026-12-09 · Se retira del índice publicado la sección de contacto de Wollenski Photo.
@@ -14,8 +33,9 @@
 - 2026-12-09 · La vista previa PNG se genera con más resolución y conserva el límite de píxeles para marcas grandes.
 - 2026-12-09 · El paso 4 usa un PNG que escala la marca completa. Los editores y la exportación conservan el SVG. Se incorpora el fondo corporativo de pinos.
 
-### English
+#### English
 
+- 2026-12-10 · The language selector is now in the upper-right corner and shares its setting with the homepage.
 - 2026-12-09 · DWS always uses dark mode and removes the theme selector.
 - 2026-12-09 · The Wollenski Photo logo links to the published homepage and preserves the selected language.
 - 2026-12-09 · Removed the Wollenski Photo contact section from the published index.
@@ -26,18 +46,23 @@
 - 2026-12-09 · The PNG preview is generated at higher resolution while retaining the pixel limit for large watermarks.
 - 2026-12-09 · Step 4 uses a PNG to scale the whole watermark. The editors and export retain SVG. The corporate pine background is embedded.
 
-## v1.0 estable / stable · 2026-12-08
+### v1.0 estable / stable · 2026-12-08
 
-### Español
+#### Español
 
 - Versión estable a partir de la RC con fuentes WOFF2 integradas. La etiqueta verde de la cabecera muestra únicamente v1.0.
 - Composición por bloques, vista previa sobre fondos de prueba, metadatos de RAW y XMP compatibles, y configuración de tipografía, fondos e imágenes.
 - Preajustes JSON y copias completas de configuración. Exportación a SVG dinámico de Darktable y a texto para `simple-text.svg`.
 - Interfaz y ayuda en español e inglés.
 
-### English
+#### English
 
 - Stable release based on the release candidate with embedded WOFF2 fonts. The green header badge displays only v1.0.
 - Block-based composition, preview over test backgrounds, metadata from supported RAW and XMP files, and controls for fonts, backgrounds, and images.
 - JSON presets and full configuration backups. Exports dynamic Darktable SVGs and text for `simple-text.svg`.
 - English and Spanish interface and help.
+
+## Photo Gear Studio
+
+- **En desarrollo.** Inventario local, catálogo Nikon y copias JSON.
+- **In development.** Local inventory, Nikon catalog, and JSON backups.
