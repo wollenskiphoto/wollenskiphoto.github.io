@@ -7,8 +7,6 @@
 - [Privacidad / Privacy](PRIVACY.md)
 - [Historial / Changelog](CHANGELOG.md)
 
-Para trabajar en el repositorio, consulta [AGENTS.md](../AGENTS.md). For repository guidance, see [AGENTS.md](../AGENTS.md).
-
 ## Español
 
 Wollenski Photo reúne la fotografía de Miguel Moreno y sus herramientas para el flujo de trabajo fotográfico.
